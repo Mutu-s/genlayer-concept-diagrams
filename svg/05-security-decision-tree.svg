@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 580" width="940" height="580" role="img" aria-label="Should the model decide this? — a contract-author checklist">
+<style>
+  .bg { fill: #ffffff; }
+  text { font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; fill: #1a1a1a; }
+  .title { font-size: 20px; font-weight: 700; }
+  .sub { font-size: 12px; fill: #666; }
+  .box { fill: #f5f7fb; stroke: #c7d0e0; stroke-width: 1.5; }
+  .box-accent { fill: #e9efff; stroke: #3b5bdb; stroke-width: 1.5; }
+  .box-det { fill: #e8f6ec; stroke: #2f9e44; stroke-width: 1.5; }
+  .box-nd  { fill: #fff3e0; stroke: #e8820c; stroke-width: 1.5; }
+  .box-danger { fill: #ffecec; stroke: #e03131; stroke-width: 1.5; }
+  .lbl { font-size: 14px; font-weight: 600; }
+  .lbl2 { font-size: 12px; fill: #555; }
+  .edge { stroke: #8a93a6; stroke-width: 1.8; fill: none; }
+  .edge-lbl { font-size: 11px; fill: #555; }
+  .zone { fill: none; stroke-dasharray: 5 4; stroke-width: 1.3; }
+  .zone-safe { stroke: #2f9e44; }
+  .zone-danger { stroke: #e03131; }
+  .diamond { fill: #fff8e6; stroke: #e8820c; stroke-width: 1.5; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #16181c; }
+    text { fill: #e8e8e8; }
+    .sub { fill: #9aa0a6; } .lbl2 { fill: #aab0b8; } .edge-lbl { fill: #aab0b8; }
+    .box { fill: #22262e; stroke: #3a4454; }
+    .box-accent { fill: #20283f; stroke: #7f9bff; }
+    .box-det { fill: #16281c; stroke: #51cf66; }
+    .box-nd  { fill: #2a2113; stroke: #ffa94d; }
+    .box-danger { fill: #2a1618; stroke: #ff6b6b; }
+    .edge { stroke: #71798c; }
+    .diamond { fill: #2a2113; stroke: #ffa94d; }
+  }
+</style>
+<defs>
+  <marker id="arw" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M0,0 L7,3 L0,6 Z" fill="#8a93a6"/>
+  </marker>
+</defs>
+<rect class="bg" x="0" y="0" width="940" height="580"/><text class="title" x="28" y="40">Should the model decide this? — a contract-author checklist</text><text class="sub" x="28" y="60">Walk every judgment in your contract down this spine before you ship.</text><polygon class="diamond" points="180,75.0 330.0,120 180,165.0 30.0,120"/><text class="lbl" x="180" y="115" text-anchor="middle">Does model output set</text><text class="lbl" x="180" y="133" text-anchor="middle">an amount / the outcome?</text><path class="edge" d="M330,120 L430,120" marker-end="url(#arw)"/><text class="edge-lbl" x="380.0" y="114.0" text-anchor="middle">yes</text><rect class="box-danger" x="430" y="84" width="230" height="72" rx="10"/><text class="lbl" x="545.0" y="119.0" text-anchor="middle">REDESIGN</text><text class="lbl2" x="545.0" y="137.0" text-anchor="middle">return a small label;</text><text class="lbl2" x="545.0" y="152.0" text-anchor="middle">compute in the contract</text><path class="edge" d="M180,165 L180,215" marker-end="url(#arw)"/><text class="edge-lbl" x="180.0" y="184.0" text-anchor="middle">no</text><polygon class="diamond" points="180,215.0 330.0,260 180,305.0 30.0,260"/><text class="lbl" x="180" y="255" text-anchor="middle">Is the evidence source</text><text class="lbl" x="180" y="273" text-anchor="middle">allow-listed in the contract?</text><path class="edge" d="M330,260 L430,260" marker-end="url(#arw)"/><text class="edge-lbl" x="380.0" y="254.0" text-anchor="middle">no</text><rect class="box-danger" x="430" y="229" width="230" height="62" rx="10"/><text class="lbl" x="545.0" y="259.0" text-anchor="middle">REJECT before the model</text><text class="lbl2" x="545.0" y="277.0" text-anchor="middle">check the host first</text><path class="edge" d="M180,305 L180,355" marker-end="url(#arw)"/><text class="edge-lbl" x="180.0" y="324.0" text-anchor="middle">yes</text><polygon class="diamond" points="180,355.0 330.0,400 180,445.0 30.0,400"/><text class="lbl" x="180" y="395" text-anchor="middle">Does the validator</text><text class="lbl" x="180" y="413" text-anchor="middle">re-derive &amp; compare?</text><path class="edge" d="M330,400 L430,400" marker-end="url(#arw)"/><text class="edge-lbl" x="380.0" y="394.0" text-anchor="middle">no</text><rect class="box-danger" x="430" y="369" width="230" height="62" rx="10"/><text class="lbl" x="545.0" y="399.0" text-anchor="middle">FIX the validator</text><text class="lbl2" x="545.0" y="417.0" text-anchor="middle">a rubber-stamp = no check</text><path class="edge" d="M180,445 L180,495" marker-end="url(#arw)"/><text class="edge-lbl" x="180.0" y="464.0" text-anchor="middle">yes</text><rect class="box-det" x="60" y="495" width="240" height="56" rx="10"/><text class="lbl" x="180.0" y="522.0" text-anchor="middle">SHIP IT</text><text class="lbl2" x="180.0" y="540.0" text-anchor="middle">hardened prompt + attack tests</text><text class="lbl2" x="700" y="250">Every &quot;yes&quot; straight down</text><text class="lbl2" x="700" y="269">the spine is one of the</text><text class="lbl2" x="700" y="288">four security rules</text><text class="lbl2" x="700" y="307">from chapter 4 of the</text><text class="lbl2" x="700" y="326">handbook.</text></svg>
